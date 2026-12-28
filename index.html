@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Desk</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="desk">
+        <header><strong>✓ &nbsp; Task Desk</strong><time id="date"></time></header>
+        <h1>My tasks</h1>
+        <p class="sub">A simple place to keep track of your day.</p>
+        <form id="form"><label for="input">New task</label>
+            <div class="entry"><input id="input" placeholder="What needs to get done?" maxlength="160"
+                    required><button>Add task</button></div>
+        </form>
+        <div class="toolbar">
+            <h2>Task list</h2><span id="count" aria-live="polite"></span>
+        </div>
+        <div class="filters" aria-label="Filter tasks"><button data-filter="all">All</button><button
+                data-filter="active">Active</button><button data-filter="done">Done</button></div>
+        <ul id="tasks"></ul>
+        <p id="empty"></p>
+        <p id="error" role="status"></p>
+        <footer>Task Desk · Local storage</footer>
+    </main>
+</body>
+
+</html>
